@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# API keys
+.env
+**/.env
+
+# Generated vector database
+**/data/chroma/
+
+# Uploaded documents
+**/data/raw/*
+!**/data/raw/.gitkeep

@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>SteelSentinel AI</title>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <div class="background-grid"></div>
+
+
+    <div class="app-container">
+
+
+        <!-- HEADER -->
+
+        <header class="topbar">
+
+            <div class="brand">
+
+                <div class="logo-mark">
+                    ⚙
+                </div>
+
+                <div>
+
+                    <h1>
+                        SteelSentinel
+                        <span>AI</span>
+                    </h1>
+
+                    <p>
+                        Industrial Document Intelligence
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="system-status">
+
+                <span class="status-dot"></span>
+
+                System Online
+
+            </div>
+
+        </header>
+
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <div class="hero-badge">
+
+                <span>✦</span>
+
+                RAG-POWERED INTELLIGENCE
+
+            </div>
+
+
+            <h2>
+
+                Your intelligent assistant for
+                <span>
+                    steel industry knowledge.
+                </span>
+
+            </h2>
+
+
+            <p>
+
+                Upload industrial documents, safety reports,
+                occupational health guidelines and technical PDFs.
+                Ask questions and receive AI-powered answers
+                with document source references.
+
+            </p>
+
+        </section>
+
+
+        <!-- MAIN GRID -->
+
+        <main class="dashboard">
+
+
+            <!-- LEFT PANEL -->
+
+            <section class="panel upload-panel">
+
+
+                <div class="panel-title">
+
+                    <div>
+
+                        <span class="section-number">
+                            01
+                        </span>
+
+                        <h3>
+                            Document Control
+                        </h3>
+
+                    </div>
+
+                    <span class="panel-icon">
+                        📄
+                    </span>
+
+                </div>
+
+
+                <!-- DOCUMENT STATUS -->
+
+                <div class="document-card">
+
+                    <div class="document-card-top">
+
+                        <div class="document-icon">
+                            PDF
+                        </div>
+
+                        <div>
+
+                            <p class="small-label">
+                                ACTIVE DOCUMENT
+                            </p>
+
+                            <p
+                                id="currentDocument"
+                                class="document-name"
+                            >
+                                No document uploaded
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="document-actions">
+
+                        <button
+                            id="deleteBtn"
+                            class="delete-btn"
+                            disabled
+                        >
+
+                            🗑 Remove
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- UPLOAD AREA -->
+
+                <div
+                    id="uploadArea"
+                    class="upload-area"
+                >
+
+                    <input
+                        type="file"
+                        id="fileInput"
+                        accept=".pdf"
+                        hidden
+                    >
+
+
+                    <div class="upload-icon">
+                        ☁
+                    </div>
+
+
+                    <h4>
+                        Drop your document here
+                    </h4>
+
+
+                    <p>
+                        or click to browse files
+                    </p>
+
+
+                    <span class="file-type">
+                        PDF ONLY
+                    </span>
+
+                </div>
+
+
+                <div
+                    id="fileInfo"
+                    class="file-info"
+                ></div>
+
+
+                <button
+                    id="uploadBtn"
+                    class="primary-btn"
+                    disabled
+                >
+
+                    Upload & Process
+
+                    <span>
+                        →
+                    </span>
+
+                </button>
+
+
+                <p
+                    id="uploadMessage"
+                    class="upload-message"
+                ></p>
+
+
+                <!-- FEATURES -->
+
+                <div class="feature-list">
+
+                    <div>
+                        <span>✓</span>
+                        Page-aware document retrieval
+                    </div>
+
+                    <div>
+                        <span>✓</span>
+                        AI-generated contextual answers
+                    </div>
+
+                    <div>
+                        <span>✓</span>
+                        Source references
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- RIGHT PANEL -->
+
+            <section class="panel chat-panel">
+
+
+                <div class="chat-top">
+
+                    <div>
+
+                        <span class="section-number">
+                            02
+                        </span>
+
+                        <h3>
+                            Intelligence Console
+                        </h3>
+
+                        <p>
+                            Ask questions about your active document
+                        </p>
+
+                    </div>
+
+
+                    <button
+                        id="clearChatBtn"
+                        class="clear-btn"
+                    >
+
+                        ✕ Clear
+
+                    </button>
+
+                </div>
+
+
+                <!-- CHAT -->
+
+                <div
+                    id="chatBox"
+                    class="chat-box"
+                >
+
+                </div>
+
+
+                <!-- INPUT -->
+
+                <div class="question-area">
+
+                    <textarea
+                        id="questionInput"
+                        placeholder="Ask something about the uploaded document..."
+                        rows="1"
+                    ></textarea>
+
+
+                    <button
+                        id="askBtn"
+                        class="send-btn"
+                    >
+
+                        <span>
+                            Ask
+                        </span>
+
+                        <span class="send-arrow">
+                            →
+                        </span>
+
+                    </button>
+
+                </div>
+
+
+                <p class="input-hint">
+
+                    Press Enter to send •
+                    Shift + Enter for a new line
+
+                </p>
+
+            </section>
+
+
+        </main>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <span>
+                STEELSENTINEL AI
+            </span>
+
+            <span class="footer-divider">
+                •
+            </span>
+
+            Document Intelligence for a Safer Industry
+
+            <span class="footer-divider">
+                •
+            </span>
+
+            Gemini-Powered RAG
+
+        </footer>
+
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

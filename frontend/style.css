@@ -1,0 +1,839 @@
+/* =========================================================
+   STEELSENTINEL AI - PROFESSIONAL UI
+   ========================================================= */
+
+
+/* -------------------------
+   GLOBAL RESET
+------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    min-height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #e5eef7;
+
+    background-color: #07111f;
+    background-image: linear-gradient(
+        135deg,
+        #07111f 0%,
+        #0b1f33 45%,
+        #063b3b 100%
+    );
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+
+/* -------------------------
+   MAIN CONTAINER
+------------------------- */
+
+.container {
+    width: 100%;
+    max-width: 1250px;
+
+    margin: 0 auto;
+    padding: 30px 20px 50px;
+}
+
+
+/* -------------------------
+   HEADER
+------------------------- */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 35px;
+    padding: 18px 22px;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+
+    background-color: rgba(10, 25, 40, 0.75);
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.25);
+
+    backdrop-filter: blur(12px);
+}
+
+
+/* -------------------------
+   LOGO
+------------------------- */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.logo-icon {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+
+    border-radius: 14px;
+
+    background-color: #14b8a6;
+    background-image: linear-gradient(
+        135deg,
+        #14b8a6,
+        #0ea5e9
+    );
+
+    box-shadow:
+        0 0 20px rgba(20, 184, 166, 0.35);
+}
+
+
+.logo-text h1 {
+    font-size: 24px;
+    font-weight: 700;
+
+    background-image: linear-gradient(
+        90deg,
+        #5eead4,
+        #38bdf8,
+        #ffffff
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.logo-text p {
+    margin-top: 3px;
+
+    font-size: 12px;
+
+    color: #94a3b8;
+}
+
+
+/* -------------------------
+   STATUS BADGE
+------------------------- */
+
+.status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 14px;
+
+    font-size: 13px;
+
+    color: #a7f3d0;
+
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    border-radius: 30px;
+
+    background-color: rgba(16, 185, 129, 0.1);
+}
+
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+
+    background-color: #10b981;
+
+    box-shadow:
+        0 0 10px #10b981;
+}
+
+
+/* -------------------------
+   HERO SECTION
+------------------------- */
+
+.hero {
+    text-align: center;
+
+    max-width: 800px;
+
+    margin: 0 auto 40px;
+}
+
+
+.hero h2 {
+    margin-bottom: 14px;
+
+    font-size: clamp(30px, 5vw, 50px);
+
+    line-height: 1.2;
+
+    color: #f8fafc;
+}
+
+
+.hero h2 span {
+    background-image: linear-gradient(
+        90deg,
+        #2dd4bf,
+        #38bdf8,
+        #818cf8
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.hero p {
+    max-width: 650px;
+
+    margin: auto;
+
+    font-size: 16px;
+    line-height: 1.7;
+
+    color: #94a3b8;
+}
+
+
+/* -------------------------
+   MAIN GRID
+------------------------- */
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+
+    gap: 25px;
+
+    align-items: stretch;
+}
+
+
+/* -------------------------
+   CARD
+------------------------- */
+
+.card {
+    padding: 25px;
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 22px;
+
+    background-color: rgba(12, 27, 45, 0.82);
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.22);
+
+    backdrop-filter: blur(14px);
+}
+
+
+/* -------------------------
+   CARD TITLE
+------------------------- */
+
+.card-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+    font-size: 19px;
+    font-weight: 600;
+
+    color: #f1f5f9;
+}
+
+
+.card-title span {
+    font-size: 22px;
+}
+
+
+/* -------------------------
+   UPLOAD AREA
+------------------------- */
+
+.upload-area {
+    min-height: 250px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border: 2px dashed rgba(45, 212, 191, 0.45);
+    border-radius: 18px;
+
+    background-color: rgba(15, 35, 52, 0.6);
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        background-color 0.25s ease;
+}
+
+
+.upload-area:hover {
+    transform: translateY(-3px);
+
+    border-color: #2dd4bf;
+
+    background-color: rgba(20, 70, 75, 0.35);
+}
+
+
+.upload-area.dragging {
+    transform: scale(1.02);
+
+    border-color: #38bdf8;
+
+    background-color: rgba(14, 165, 233, 0.1);
+}
+
+
+.upload-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 16px;
+
+    font-size: 32px;
+
+    border-radius: 20px;
+
+    background-color: rgba(20, 184, 166, 0.15);
+
+    box-shadow:
+        0 0 25px rgba(20, 184, 166, 0.12);
+}
+
+
+.upload-area h3 {
+    margin-bottom: 8px;
+
+    font-size: 18px;
+
+    color: #f8fafc;
+}
+
+
+.upload-area p {
+    margin-bottom: 8px;
+
+    font-size: 14px;
+
+    color: #94a3b8;
+}
+
+
+.upload-area small {
+    font-size: 12px;
+
+    color: #64748b;
+}
+
+
+/* -------------------------
+   FILE INFO
+------------------------- */
+
+.file-info {
+    min-height: 25px;
+
+    margin-top: 15px;
+
+    font-size: 14px;
+
+    color: #cbd5e1;
+
+    word-break: break-word;
+}
+
+
+/* -------------------------
+   BUTTONS
+------------------------- */
+
+button {
+    border: none;
+    outline: none;
+
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+
+button:disabled {
+    opacity: 0.55;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* -------------------------
+   UPLOAD BUTTON
+------------------------- */
+
+#uploadBtn {
+    width: 100%;
+
+    margin-top: 18px;
+    padding: 14px 20px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    color: #02120f;
+
+    border-radius: 12px;
+
+    background-color: #2dd4bf;
+    background-image: linear-gradient(
+        90deg,
+        #2dd4bf,
+        #38bdf8
+    );
+
+    box-shadow:
+        0 8px 25px rgba(45, 212, 191, 0.22);
+}
+
+
+/* -------------------------
+   DELETE BUTTON
+------------------------- */
+
+#deleteBtn {
+    width: 100%;
+
+    margin-top: 12px;
+    padding: 12px 20px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #fecaca;
+
+    border: 1px solid rgba(248, 113, 113, 0.4);
+    border-radius: 12px;
+
+    background-color: rgba(127, 29, 29, 0.2);
+}
+
+
+#deleteBtn:hover {
+    color: #ffffff;
+
+    background-color: rgba(220, 38, 38, 0.45);
+}
+
+
+/* -------------------------
+   UPLOAD MESSAGE
+------------------------- */
+
+#uploadMessage {
+    min-height: 25px;
+
+    margin-top: 15px;
+
+    text-align: center;
+
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* -------------------------
+   CHAT CARD
+------------------------- */
+
+.chat-card {
+    display: flex;
+    flex-direction: column;
+
+    min-height: 560px;
+}
+
+
+/* -------------------------
+   CHAT BOX
+------------------------- */
+
+.chat-box {
+    flex: 1;
+
+    max-height: 430px;
+    overflow-y: auto;
+
+    padding: 5px 8px 10px;
+
+    scrollbar-width: thin;
+}
+
+
+/* -------------------------
+   SCROLLBAR
+------------------------- */
+
+.chat-box::-webkit-scrollbar {
+    width: 7px;
+}
+
+
+.chat-box::-webkit-scrollbar-track {
+    background-color: rgba(255, 255, 255, 0.04);
+
+    border-radius: 20px;
+}
+
+
+.chat-box::-webkit-scrollbar-thumb {
+    border-radius: 20px;
+
+    background-color: rgba(45, 212, 191, 0.5);
+}
+
+
+/* -------------------------
+   MESSAGE ROW
+------------------------- */
+
+.message-row {
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 18px;
+
+    align-items: flex-start;
+}
+
+
+.user-row {
+    flex-direction: row-reverse;
+}
+
+
+/* -------------------------
+   AVATAR
+------------------------- */
+
+.avatar {
+    min-width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 6px;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    border-radius: 12px;
+
+    color: #ffffff;
+
+    background-color: #334155;
+}
+
+
+.user-row .avatar {
+    background-color: #0284c7;
+}
+
+
+.bot-row .avatar {
+    background-color: #0f766e;
+}
+
+
+/* -------------------------
+   CHAT MESSAGE
+------------------------- */
+
+.chat-message {
+    max-width: 82%;
+
+    padding: 13px 16px;
+
+    border-radius: 16px;
+
+    font-size: 14px;
+    line-height: 1.65;
+
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+
+.user-message {
+    color: #e0f2fe;
+
+    border: 1px solid rgba(56, 189, 248, 0.2);
+
+    background-color: rgba(14, 116, 144, 0.28);
+
+    border-top-right-radius: 4px;
+}
+
+
+.bot-message {
+    color: #dbeafe;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    background-color: rgba(30, 41, 59, 0.7);
+
+    border-top-left-radius: 4px;
+}
+
+
+/* -------------------------
+   CHAT INPUT AREA
+------------------------- */
+
+.chat-input-area {
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 15px;
+    padding-top: 15px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+
+#questionInput {
+    flex: 1;
+
+    min-height: 52px;
+
+    padding: 14px 16px;
+
+    resize: none;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    color: #f8fafc;
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 13px;
+
+    outline: none;
+
+    background-color: rgba(15, 23, 42, 0.7);
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+#questionInput::placeholder {
+    color: #64748b;
+}
+
+
+#questionInput:focus {
+    border-color: #2dd4bf;
+
+    box-shadow:
+        0 0 0 3px rgba(45, 212, 191, 0.1);
+}
+
+
+/* -------------------------
+   ASK BUTTON
+------------------------- */
+
+#askBtn {
+    min-width: 105px;
+
+    padding: 0 20px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #02120f;
+
+    border-radius: 13px;
+
+    background-color: #2dd4bf;
+    background-image: linear-gradient(
+        135deg,
+        #2dd4bf,
+        #38bdf8
+    );
+}
+
+
+/* -------------------------
+   EMPTY CHAT MESSAGE
+------------------------- */
+
+.welcome-message {
+    padding: 20px;
+
+    text-align: center;
+
+    color: #94a3b8;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* -------------------------
+   FOOTER
+------------------------- */
+
+.footer {
+    margin-top: 30px;
+
+    text-align: center;
+
+    font-size: 12px;
+
+    color: #64748b;
+}
+
+
+/* -------------------------
+   RESPONSIVE TABLET
+------------------------- */
+
+@media (max-width: 900px) {
+
+    .main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .chat-card {
+        min-height: 500px;
+    }
+}
+
+
+/* -------------------------
+   RESPONSIVE MOBILE
+------------------------- */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 15px 12px 30px;
+    }
+
+
+    .header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+        padding: 16px;
+    }
+
+
+    .hero {
+        margin-bottom: 25px;
+    }
+
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+
+    .hero p {
+        font-size: 14px;
+    }
+
+
+    .card {
+        padding: 18px;
+    }
+
+
+    .upload-area {
+        min-height: 220px;
+    }
+
+
+    .chat-input-area {
+        flex-direction: column;
+    }
+
+
+    #askBtn {
+        width: 100%;
+        min-height: 48px;
+    }
+
+
+    .chat-message {
+        max-width: 85%;
+    }
+}
